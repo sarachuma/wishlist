@@ -487,5 +487,52 @@
     "youtubeUrl": "",
     "reviewUrl": "",
     "reviewText": ""
+  },
+  {
+    "id": 4414620,
+    "title": "Book Nook",
+    "type": "Игра",
+    "status": "В вишлисте",
+    "steamAppId": "4414620",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/1110511aa5a8e7a369a617220f0d384fc3d06154/header.jpg?t=1794842889",
+    "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/5faa646724de7f942e89aa7cece27ba69747fee4/page_bg_raw.jpg?t=1794842889",
+    "dateRequested": "29.11.2026",
+    "year": "2026",
+    "price": "Неизвестно",
+    "isFree": "false",
+    "datePriceUpdated": "29.11.2026",
+    "studios": "Malapata Studio (Изд: Malapata Studio, Wings)",
+    "genres": "Казуальные игры",
+    "platforms": "Windows, Mac",
+    "overview": "Собирай миниатюрные диорамы в Book Nook деталь за деталью. Расставляй мебель, украшения и мелкие предметы в каждом уголке. Никакого давления, никакого таймера. Почувствуй, как всё встаёт на своё место, и открой историю каждого Book Nook.",
+    "detailedDesc": "Собирай миниатюрные сцены в Book Nook деталь за деталью. Расставляй мебель, украшения и мелкие детали, пока всё не окажется на своём месте. Создавай и наслаждайся, каждая диорама хранит свою историю.Дзен-головоломкиНикакого таймера, никакого давления. Найди место для каждой детали и почувствуй этот мягкий «клик», когда всё встаёт на своё место. Пазл, который раскрывается в твоём темпе.Собери каждую детальДобавляй деталь за деталью и наблюдай, как твой Book Nook превращается в завершённую сцену. От крупной мебели до самых маленьких украшений, сцена складывается шаг за шагом.Каждый Book Nook рассказывает историюЗа каждым Book Nook скрывается история. Заверши сцену и загляни в жизнь Дарио и Элоры: от детства до старости, о любви, семье и тех, кто всегда держит нас за руку.Любишь спокойные игры с элементами пазла, которые просто приносят удовольствие? Добавь Book Nook в список желаемого и будь в курсе всех новостей.",
+    "metacriticScore": "Нет оценок",
+    "metacriticUrl": "",
+    "website": "",
+    "dlcCount": "0",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/5045d70fa9b8a76e6c3c576308a6838a38fd440e/ss_5045d70fa9b8a76e6c3c576308a6838a38fd440e.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/2e307582ca374cf5e58a00c682d590affaf9d5c9/ss_2e307582ca374cf5e58a00c682d590affaf9d5c9.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/369c3ce990e4a70c1a7096b404711951b79d35c2/ss_369c3ce990e4a70c1a7096b404711951b79d35c2.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/981ef3408e5d9a4c26855857a7151e2e48837324/ss_981ef3408e5d9a4c26855857a7151e2e48837324.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/822c01a2aa2cd8db2570a689d41e46c1607bcf67/ss_822c01a2aa2cd8db2570a689d41e46c1607bcf67.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/ab54d5f51dd78efdd4c95e4df47dd9235da847f0/ss_ab54d5f51dd78efdd4c95e4df47dd9235da847f0.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/782511a6a59b1cecfaf1fbccb9f2711c51c760ec/ss_782511a6a59b1cecfaf1fbccb9f2711c51c760ec.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/ad7c2957256132449eced35cc71a88283554eb6f/ss_ad7c2957256132449eced35cc71a88283554eb6f.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/cd32b632a2f0c463019c6774bd2aa64ad3298923/ss_cd32b632a2f0c463019c6774bd2aa64ad3298923.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/e690b5b7f7aaef2b86a9f4e255e3a2a9e7ca009c/ss_e690b5b7f7aaef2b86a9f4e255e3a2a9e7ca009c.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/32940922662c59546edfc5c058043b02469acba1/ss_32940922662c59546edfc5c058043b02469acba1.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/be85bedb77d15fc4a9e825d81eb85b46dd12fa00/ss_be85bedb77d15fc4a9e825d81eb85b46dd12fa00.1920x1080.jpg?t=1794842889",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/53e9cd59f9f280ce0d0e336f96ad7d4c330dfb8d/ss_53e9cd59f9f280ce0d0e336f96ad7d4c330dfb8d.1920x1080.jpg?t=1794842889"
+    ],
+    "trailers": [
+      "https://video.akamai.steamstatic.com/store_trailers/4414620/1130196716/388bf4d94a9103c2f0ab3815155f5ca539283297/1794831953/hls_264_master.m3u8?t=1794832513"
+    ],
+    "postUrl": "",
+    "tgRecordUrl": "",
+    "boostyUrl": "",
+    "youtubeUrl": "",
+    "reviewUrl": "",
+    "reviewText": ""
   }
 ]
