@@ -751,5 +751,47 @@
     "youtubeUrl": "",
     "reviewUrl": "",
     "reviewText": ""
+  },
+  {
+    "id": 3225710,
+    "title": "The Fall of Sil Myrrha",
+    "type": "Игра",
+    "status": "В вишлисте",
+    "steamAppId": "3225710",
+    "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/d9e541370e687c33160180a99a9cca03143a0402/header.jpg?t=1796990199",
+    "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/35ba921c00952db00265cd90d9da81ab5278e406/page_bg_raw.jpg?t=1796990199",
+    "dateRequested": "14.12.2026",
+    "year": "????",
+    "price": "Неизвестно",
+    "isFree": "false",
+    "datePriceUpdated": "14.12.2026",
+    "studios": "Rundisc (Изд: Focus Entertainment)",
+    "genres": "Приключенческие игры, Инди",
+    "platforms": "Windows",
+    "overview": "In this captivating puzzle-adventure game, step into the shoes of four memorable characters, solve intricate puzzles and master the butterfly effect to rewrite the fate of the city. Will you find the key to Sil Myrrha’s survival, or seal its downfall?",
+    "detailedDesc": "Step into the shoes of four distinct characters whose fates are deeply intertwined to piece together what's happening in the fascinating city of Sil Myrrha and solve ingenious puzzles along your journey. A neighbor to ancient Sennaar, Sil Myrrha is a prosperous city shaped by the richness of its culture and the hard work of its diverse population. But beneath this apparent splendor, trouble is brewing... Its destiny is not yet written, and the power to tip the scales is in your hands.As the story unfolds, you will cross paths with four memorable characters: from a visiting Sennaari diplomat and a young boy wandering with his mechanical friend, to an agent tied to a shadowy organization and an ambitious merchant chasing fortune.  Coming from different backgrounds, they do not know each other, but their actions resonate. Through an inescapable butterfly effect, their paths intertwine: the choice of one will change the trajectory of the others. It is up to you to write what could be the very last chapter of Sil Myrrha's story.At the heart of your journey lies a rich variety of brain-teasing puzzles. Operating wondrous devices, manipulating intricate machinery or deciphering forgotten languages, every step forward sheds new light on Sil Myrrha's nature, and the key to saving it.   Your deduction journal is your guide to making sense of it all. Use it to track each character's day, cross-reference their actions, and compile their shared knowledge to solve even the most mind-bending puzzles around you.Brought to life by the team behind Chants of Sennaar, Sil Myrrha is a living mosaic. From sun-drenched promenades to its shadowy underbelly, the city's contrasting aesthetics mirror the forces simmering below the surface. Each district has its own soul, defined by its distinct population, architecture, and color palette.   More than just a setting, Sil Myrrha is the real protagonist of your journey. To alter its destiny, you must first learn to understand it, read its people, and unearth the secrets buried beneath.",
+    "metacriticScore": "Нет оценок",
+    "metacriticUrl": "",
+    "website": "",
+    "dlcCount": "0",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/de566d95947bca057c9ade571e55903353efe979/ss_de566d95947bca057c9ade571e55903353efe979.1920x1080.jpg?t=1796990199",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/a293eca83e7ff58cd389c2e2b0f69f500d23b70f/ss_a293eca83e7ff58cd389c2e2b0f69f500d23b70f.1920x1080.jpg?t=1796990199",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/c06e1b28150999d158ce56968fd62506101880c6/ss_c06e1b28150999d158ce56968fd62506101880c6.1920x1080.jpg?t=1796990199",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/01c2d33b8b6d6225ede6c9936be61c76e8f76bfb/ss_01c2d33b8b6d6225ede6c9936be61c76e8f76bfb.1920x1080.jpg?t=1796990199",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/a9a1853bc660b187e2fe8920e414334c95083259/ss_a9a1853bc660b187e2fe8920e414334c95083259.1920x1080.jpg?t=1796990199",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/2df2156e9f97f9b16da16da4a6c93787e374aba4/ss_2df2156e9f97f9b16da16da4a6c93787e374aba4.1920x1080.jpg?t=1796990199",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/e5052f96cea5baa2a787affed05d82ffd34a2fd5/ss_e5052f96cea5baa2a787affed05d82ffd34a2fd5.1920x1080.jpg?t=1796990199",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225710/e72ca0edb78d41da5f3e2ef9703217fa3885f15d/ss_e72ca0edb78d41da5f3e2ef9703217fa3885f15d.1920x1080.jpg?t=1796990199"
+    ],
+    "trailers": [
+      "https://video.akamai.steamstatic.com/store_trailers/3225710/496303218/9eb49a34ff96d3d04926b638ac66fe4d76da4f54/1796810520/hls_264_master.m3u8?t=1796949836"
+    ],
+    "postUrl": "",
+    "tgRecordUrl": "",
+    "boostyUrl": "",
+    "youtubeUrl": "",
+    "reviewUrl": "",
+    "reviewText": ""
   }
 ]
